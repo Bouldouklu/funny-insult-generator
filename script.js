@@ -218,10 +218,10 @@ function initializeApp() {
     // Log that the app is ready
     console.log('Funny Insult Generator loaded and ready!');
     
-    // Optional: Generate an initial insult automatically
-    // generateInsult();
+    // Generate an initial insult automatically when the page loads
+    generateInsult();
     
-    // Optional: Add keyboard shortcuts
+    // Add keyboard shortcuts for better user experience
     document.addEventListener('keydown', function(event) {
         // Press Enter or Space to generate new insult
         if (event.key === 'Enter' || event.key === ' ') {
