@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Funny Insult Generator</title>
+    <!-- Link to our CSS file for styling -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Main container that holds everything -->
+    <div class="container">
+        <!-- Header section with title -->
+        <header>
+            <h1>🥕 Funny Insult Generator 🍌</h1>
+            <p>Generate hilarious vegetable and fruit-based insults!</p>
+        </header>
+
+        <!-- Main content area -->
+        <main>
+            <!-- This div will display the generated insult -->
+            <div class="insult-display" id="insultDisplay">
+                <p>Click the button below to generate your first insult!</p>
+            </div>
+
+            <!-- Button to generate new insults -->
+            <button class="generate-btn" id="generateBtn" onclick="generateInsult()">
+                Generate Insult
+            </button>
+
+            <!-- Button to copy the insult to clipboard -->
+            <button class="copy-btn" id="copyBtn" onclick="copyInsult()" style="display: none;">
+                Copy to Clipboard
+            </button>
+
+            <!-- Display area for copy confirmation -->
+            <div class="copy-message" id="copyMessage"></div>
+        </main>
+
+        <!-- Footer with some fun info -->
+        <footer>
+            <p>Made with 🥒 and JavaScript</p>
+        </footer>
+    </div>
+
+    <!-- Link to our JavaScript file - this should be at the end of body -->
+    <script src="script.js"></script>
+</body>
+</html>
